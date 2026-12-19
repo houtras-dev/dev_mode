@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.idea/
+
+# 爬取结果文件不纳入版本管理
+*.xlsx
